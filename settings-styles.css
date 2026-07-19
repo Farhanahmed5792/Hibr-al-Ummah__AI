@@ -232,7 +232,11 @@
 .mobile-only { display: none; }
 
 /* --- ACTIVE / SLIDE STATE (Signup Debane par) --- */
-.auth-box.right-panel-active .login-container { transform: translateX(100%); }
+.auth-box.right-panel-active .login-container {
+  transform: translateX(100%);
+  opacity: 0;
+  z-index: 1;
+}
 .auth-box.right-panel-active .signup-container {
   transform: translateX(100%);
   opacity: 1;
